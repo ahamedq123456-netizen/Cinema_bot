@@ -3,6 +3,12 @@ on:
   schedule:
     - cron: "0 */6 * * *"
   workflow_dispatch:
+    inputs:
+      send_list:
+        description: "إرسال قائمة الأفلام الحالية"
+        type: boolean
+        required: false
+        default: false
 permissions:
   contents: write
 jobs:
@@ -17,6 +23,7 @@ jobs:
         env:
           TOKEN: ${{ secrets.TOKEN }}
           CHAT_ID: ${{ secrets.CHAT_ID }}
+          SEND_LIST: ${{ inputs.send_list && '1' || '0' }}
         run: python3 check.py
       - name: حفظ قائمة الأفلام
         run: |
