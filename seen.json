@@ -1,19 +1,70 @@
 {
- "jumanji-open-world": {"title": "Jumanji: Open World", "url": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html"},
- "avengers-doomsday": {"title": "Avengers: Doomsday", "url": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html"},
- "dune-part-three": {"title": "Dune: Part Three", "url": "https://scenecinemas.com/english/cfc/movie-details/dune-part-three.html"},
- "hadoota": {"title": "Hadoota", "url": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html"},
- "wala-kan-ala-albal": {"title": "Wala Kan Ala Albal", "url": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html"},
- "a-mouse-hunt-for-christmas": {"title": "A Mouse Hunt For Christmas", "url": "https://scenecinemas.com/english/cfc/movie-details/a-mouse-hunt-for-christmas.html"},
- "matloub-aelyan": {"title": "Matloub Aelyan", "url": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html"},
- "focker-in-law": {"title": "Focker In-Law", "url": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html"},
- "ebenezer": {"title": "Ebenezer", "url": "https://scenecinemas.com/english/cfc/movie-details/ebenezer.html"},
- "the-hunger-games-sunrise-on-the-reaping": {"title": "The Hunger Games: Sunrise on the Reaping", "url": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html"},
- "hexed": {"title": "Hexed", "url": "https://scenecinemas.com/english/cfc/movie-details/hexed.html"},
- "the-cat-in-the-hat-arabic-dubbed": {"title": "The Cat In The Hat - Arabic (dubbed)", "url": "https://scenecinemas.com/english/cfc/movie-details/the-cat-in-the-hat-arabic.html"},
- "guest-11": {"title": "Guest 11", "url": "https://scenecinemas.com/english/cfc/movie-details/guest-no-11.html"},
- "the-angry-birds-movie-3": {"title": "The Angry Birds Movie 3", "url": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3.html"},
- "king-hindi": {"title": "King (Hindi)", "url": "https://scenecinemas.com/english/cfc/movie-details/king-hindi.html"},
- "the-angry-birds-movie-3-arabic": {"title": "The Angry Birds Movie 3 (Arabic)", "url": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3-arabic.html"},
- "bury-the-devil": {"title": "Bury The Devil", "url": "https://scenecinemas.com/english/cfc/movie-details/bury-the-devil.html"}
+ "jumanji-open-world": {
+  "title": "Jumanji: Open World",
+  "url": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html"
+ },
+ "avengers-doomsday": {
+  "title": "Avengers: Doomsday",
+  "url": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html"
+ },
+ "dune-part-three": {
+  "title": "Dune: Part Three",
+  "url": "https://scenecinemas.com/english/cfc/movie-details/dune-part-three.html"
+ },
+ "hadoota": {
+  "title": "Hadoota",
+  "url": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html"
+ },
+ "wala-kan-ala-albal": {
+  "title": "Wala Kan Ala Albal",
+  "url": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html"
+ },
+ "a-mouse-hunt-for-christmas": {
+  "title": "A Mouse Hunt For Christmas",
+  "url": "https://scenecinemas.com/english/cfc/movie-details/a-mouse-hunt-for-christmas.html"
+ },
+ "matloub-aelyan": {
+  "title": "Matloub Aelyan",
+  "url": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html"
+ },
+ "focker-in-law": {
+  "title": "Focker In-Law",
+  "url": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html"
+ },
+ "ebenezer": {
+  "title": "Ebenezer",
+  "url": "https://scenecinemas.com/english/cfc/movie-details/ebenezer.html"
+ },
+ "the-hunger-games-sunrise-on-the-reaping": {
+  "title": "The Hunger Games: Sunrise on the Reaping",
+  "url": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html"
+ },
+ "hexed": {
+  "title": "Hexed",
+  "url": "https://scenecinemas.com/english/cfc/movie-details/hexed.html"
+ },
+ "the-cat-in-the-hat-arabic-dubbed": {
+  "title": "The Cat In The Hat - Arabic (dubbed)",
+  "url": "https://scenecinemas.com/english/cfc/movie-details/the-cat-in-the-hat-arabic.html"
+ },
+ "guest-11": {
+  "title": "Guest 11",
+  "url": "https://scenecinemas.com/english/cfc/movie-details/guest-no-11.html"
+ },
+ "the-angry-birds-movie-3": {
+  "title": "The Angry Birds Movie 3",
+  "url": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3.html"
+ },
+ "king-hindi": {
+  "title": "King (Hindi)",
+  "url": "https://scenecinemas.com/english/cfc/movie-details/king-hindi.html"
+ },
+ "the-angry-birds-movie-3-arabic": {
+  "title": "The Angry Birds Movie 3 (Arabic)",
+  "url": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3-arabic.html"
+ },
+ "bury-the-devil": {
+  "title": "Bury The Devil",
+  "url": "https://scenecinemas.com/english/cfc/movie-details/bury-the-devil.html"
+ }
 }
