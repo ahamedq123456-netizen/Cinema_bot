@@ -23,37 +23,25 @@
   "title": "Mamsous",
   "url": "https://scenecinemas.com/english/cfc/movie-details/mamsous-arabic.html"
  },
- "a-mouse-hunt-for-christmas": {
-  "title": "A Mouse Hunt For Christmas",
-  "url": "https://scenecinemas.com/english/cfc/movie-details/a-mouse-hunt-for-christmas.html"
- },
  "matloub-aelyan": {
   "title": "Matloub Aelyan",
   "url": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html"
+ },
+ "pendulum": {
+  "title": "Pendulum",
+  "url": "https://scenecinemas.com/english/cfc/movie-details/pendulum.html"
  },
  "the-hunger-games-sunrise-on-the-reaping": {
   "title": "The Hunger Games: Sunrise on the Reaping",
   "url": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html"
  },
- "focker-in-law": {
-  "title": "Focker In-Law",
-  "url": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html"
+ "a-mouse-hunt-for-christmas": {
+  "title": "A Mouse Hunt For Christmas",
+  "url": "https://scenecinemas.com/english/cfc/movie-details/a-mouse-hunt-for-christmas.html"
  },
  "the-cat-in-the-hat-arabic-dubbed": {
   "title": "The Cat In The Hat - Arabic (dubbed)",
   "url": "https://scenecinemas.com/english/cfc/movie-details/the-cat-in-the-hat-arabic.html"
- },
- "ebenezer": {
-  "title": "Ebenezer",
-  "url": "https://scenecinemas.com/english/cfc/movie-details/ebenezer.html"
- },
- "hexed": {
-  "title": "Hexed",
-  "url": "https://scenecinemas.com/english/cfc/movie-details/hexed.html"
- },
- "guest-11": {
-  "title": "Guest 11",
-  "url": "https://scenecinemas.com/english/cfc/movie-details/guest-no-11.html"
  },
  "the-angry-birds-movie-3": {
   "title": "The Angry Birds Movie 3",
@@ -63,6 +51,14 @@
   "title": "King (Hindi)",
   "url": "https://scenecinemas.com/english/cfc/movie-details/king-hindi.html"
  },
+ "monster-mia": {
+  "title": "Monster Mia",
+  "url": "https://scenecinemas.com/english/cfc/movie-details/monster-mia.html"
+ },
+ "focker-in-law": {
+  "title": "Focker In-Law",
+  "url": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html"
+ },
  "the-angry-birds-movie-3-arabic": {
   "title": "The Angry Birds Movie 3 (Arabic)",
   "url": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3-arabic.html"
@@ -70,5 +66,17 @@
  "bury-the-devil": {
   "title": "Bury The Devil",
   "url": "https://scenecinemas.com/english/cfc/movie-details/bury-the-devil.html"
+ },
+ "ebenezer": {
+  "title": "Ebenezer",
+  "url": "https://scenecinemas.com/english/cfc/movie-details/ebenezer.html"
+ },
+ "guest-11": {
+  "title": "Guest 11",
+  "url": "https://scenecinemas.com/english/cfc/movie-details/guest-no-11.html"
+ },
+ "hexed": {
+  "title": "Hexed",
+  "url": "https://scenecinemas.com/english/cfc/movie-details/hexed.html"
  }
 }
